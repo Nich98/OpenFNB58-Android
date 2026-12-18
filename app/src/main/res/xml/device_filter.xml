@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- FNIRSI FNB58: VID 0x2E3C (11836), PID 0x5558 (21848) -->
+    <usb-device vendor-id="11836" product-id="21848" />
+</resources>
