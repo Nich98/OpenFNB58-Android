@@ -1,0 +1,87 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Diagonal USB Power Meter body rotated -45 deg around center (54, 54) -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:rotation="-45">
+
+        <!-- USB-A Plug (left side) -->
+        <path
+            android:fillColor="#DCE4EE"
+            android:strokeColor="#1E3A5F"
+            android:strokeWidth="1.2"
+            android:pathData="M18,47 L28,47 L28,61 L18,61 C17,61 16.5,60.5 16.5,59.5 L16.5,48.5 C16.5,47.5 17,47 18,47 Z" />
+        <!-- USB Plug pins -->
+        <path
+            android:fillColor="#8B9BB0"
+            android:pathData="M20,50 h4 v3 h-4 z M20,55 h4 v3 h-4 z" />
+
+        <!-- Meter Body -->
+        <path
+            android:fillColor="#64B5F6"
+            android:strokeColor="#E3F2FD"
+            android:strokeWidth="1.4"
+            android:pathData="M28,37 L80,37 C85,37 89,41 89,46 L89,62 C89,67 85,71 80,71 L28,71 C25.5,71 24,69.5 24,67 L24,41 C24,38.5 25.5,37 28,37 Z" />
+
+        <!-- Display Screen -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:strokeColor="#1565C0"
+            android:strokeWidth="1.2"
+            android:pathData="M34,41.5 L67,41.5 C68.5,41.5 69.5,42.5 69.5,44 L69.5,64 C69.5,65.5 68.5,66.5 67,66.5 L34,66.5 C32.5,66.5 31.5,65.5 31.5,64 L31.5,44 C31.5,42.5 32.5,41.5 34,41.5 Z" />
+
+        <!-- Live Waveform / Power trace on screen -->
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#0066FF"
+            android:strokeWidth="2.0"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M35,51 L43,51 L47,47 L56,47 L60,51 L66,51" />
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#FF6D00"
+            android:strokeWidth="2.0"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M35,60 L45,60 L49,55 L54,62 L58,57 L66,57" />
+
+        <!-- Signal / Pulse icon on right side of body (gold/yellow like ic_logo) -->
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#FFD54F"
+            android:strokeWidth="2.0"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M73,54 L76,54 L78,48 L81,60 L83,54 L86,54" />
+        <!-- Wireless arcs -->
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#FFD54F"
+            android:strokeWidth="1.5"
+            android:strokeLineCap="round"
+            android:pathData="M75,45 Q79.5,42 84,45" />
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#FFD54F"
+            android:strokeWidth="1.5"
+            android:strokeLineCap="round"
+            android:pathData="M77,47.5 Q79.5,45.8 82,47.5" />
+
+        <!-- Three signature accent dots (orange, green, blue) -->
+        <path
+            android:fillColor="#FF6D00"
+            android:pathData="M75,65 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0" />
+        <path
+            android:fillColor="#00A83F"
+            android:pathData="M79.5,65 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0" />
+        <path
+            android:fillColor="#0055D4"
+            android:pathData="M84,65 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0" />
+    </group>
+</vector>
