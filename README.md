@@ -59,7 +59,7 @@ Built with **Kotlin** and **Jetpack Compose** with live dual-axis charts, toggle
 
 ## Requirements
 
-- Android 8.0+ (`minSdk 26`, `targetSdk 36`, `compileSdk 37`)
+- Android 6.0+ (`minSdk 23`, `targetSdk 36`, `compileSdk 37`)
 - JDK 17+ and Android SDK (to build from source)
 - Bluetooth LE permissions (granted at runtime) or USB OTG cable for wired mode
 
